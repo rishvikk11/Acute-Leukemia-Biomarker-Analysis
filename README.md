@@ -8,7 +8,7 @@ Key Features:
 
 - Comparative Genetic Analysis: Conducted an in-depth comparison of genetic biomarkers between AML and ALL using mRNA expression data.
 - Predictive Model Development: Developed a predictive model using Analysis of Variance (ANOVA) and Multiple Logistic Regression, achieving 96% accuracy in disease classification.
-- Collaborative Research: Co-authored and presented findings in an 18-page research paper alongside a Stanford Ph.D. graduate at the Lumiere Education Symposium.
+- Collaborative Research: Co-authored and presented findings in an 12-page research paper alongside a Stanford Ph.D. graduate at the Lumiere Education Symposium.
 
 Tools and Technologies: 
 
