@@ -1,4 +1,4 @@
-[Read the paper (PDF)] [Lumiere_Research_Paper.pdf](https://github.com/user-attachments/files/36249610/Lumiere_Research_Paper.pdf)
+Read the paper (PDF) [Lumiere_Research_Paper.pdf](https://github.com/user-attachments/files/36249610/Lumiere_Research_Paper.pdf)
 
 # Genetic Biomarker Analysis for Leukemia Classification
 
